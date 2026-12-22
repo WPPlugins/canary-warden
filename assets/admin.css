@@ -1,0 +1,209 @@
+/*
+ * Settings → Canary Warden. Loaded on that page only. Warm "ink" neutrals
+ * and the canary of Canary Warden's own look, sized to sit inside wp-admin.
+ */
+
+.cw-page {
+    max-width: 720px;
+    --cw-ink: #1c1a17;
+    --cw-ink-hover: #34302a;
+    --cw-muted: #6b665e;
+    --cw-line: #e7e3dc;
+    --cw-canary: #f6d02e;
+    --cw-good: #00a32a;
+    --cw-quiet: #996800;
+}
+
+.cw-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0 20px;
+}
+
+.cw-header .cw-mark {
+    width: 44px;
+    height: 44px;
+    color: var(--cw-ink);
+}
+
+.cw-header h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.cw-header p {
+    margin: 2px 0 0;
+    color: var(--cw-muted);
+}
+
+.cw-card {
+    background: #fff;
+    border: 1px solid var(--cw-line);
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(28, 26, 23, 0.04);
+    margin-bottom: 16px;
+}
+
+.cw-card-body {
+    padding: 20px 24px;
+}
+
+.cw-card-body > :first-child {
+    margin-top: 0;
+}
+
+.cw-card-body > :last-child {
+    margin-bottom: 0;
+}
+
+.cw-card h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+
+.cw-card-footer {
+    border-top: 1px solid var(--cw-line);
+    padding: 14px 24px;
+    background: #fbfaf8;
+    border-radius: 0 0 10px 10px;
+}
+
+.cw-muted {
+    color: var(--cw-muted);
+}
+
+/* The one main action: ink, with the mark. */
+.cw-button-brand.button,
+.cw-button-brand.button:focus {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    padding: 0 18px 0 12px;
+    background: var(--cw-ink);
+    border-color: var(--cw-ink);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.cw-button-brand.button:hover {
+    background: var(--cw-ink-hover);
+    border-color: var(--cw-ink-hover);
+    color: #fff;
+}
+
+.cw-button-brand.button:focus {
+    box-shadow:
+        0 0 0 2px #fff,
+        0 0 0 4px var(--cw-canary);
+    outline: none;
+}
+
+.cw-button-brand .cw-mark {
+    width: 24px;
+    height: 24px;
+    color: #fff;
+    flex: none;
+}
+
+/* Secondary actions: plain WordPress buttons, rounded to match. */
+.cw-page .button.cw-button {
+    border-radius: 6px;
+}
+
+.cw-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.cw-dot {
+    display: inline-block;
+    flex: none;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--cw-good);
+    box-shadow: 0 0 0 3px rgba(0, 163, 42, 0.15);
+}
+
+.cw-dot.is-quiet {
+    background: var(--cw-quiet);
+    box-shadow: 0 0 0 3px rgba(153, 104, 0, 0.15);
+}
+
+.cw-facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 24px;
+    margin: 0;
+}
+
+.cw-facts dt {
+    color: var(--cw-muted);
+}
+
+.cw-facts dd {
+    margin: 0;
+}
+
+.cw-details summary {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.cw-details[open] summary {
+    margin-bottom: 12px;
+}
+
+.cw-details textarea {
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.cw-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.cw-row form {
+    margin: 0;
+}
+
+.cw-or {
+    color: var(--cw-muted);
+    margin: 14px 0;
+}
+
+/* Disconnect: a quiet red link at the end, not a big button. */
+.cw-disconnect {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.cw-disconnect form {
+    margin: 0;
+}
+
+.cw-page .button-link.cw-link-delete {
+    color: #b32d2e;
+    text-decoration: underline;
+}
+
+.cw-page .button-link.cw-link-delete:hover {
+    color: #8a2424;
+}
